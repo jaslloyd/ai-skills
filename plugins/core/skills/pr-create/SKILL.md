@@ -134,5 +134,13 @@ gh pr create --draft --base <BASE> --title "..." --body-file <tmpfile>
 No agent attribution in commits or the PR body (no `Co-Authored-By`, no "Generated
 with ..." lines), unless the repo's rules ask for it.
 
+## 8. Screenshot
+
+If the change is something you can see (a page, a component, a style, a popup, a CLI's
+output and so on), add a screenshot to the PR straight away by following the
+`pr-screenshot` skill: run the app, capture the change with the browser or preview tool
+you have, and embed it in the description. Skip this for changes with nothing to see
+(refactors, config, data plumbing, docs), and say that you skipped it.
+
 Print the PR URL and the branch the checkout is on now. Then stop. Don't wait for or
 respond to review comments.
