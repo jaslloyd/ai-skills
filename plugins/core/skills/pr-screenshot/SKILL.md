@@ -37,6 +37,11 @@ Read the user's and the repo's agent instruction files (for example `AGENTS.md`,
   normal desktop size. Stop any server you started once you're done.
 - **You can't capture one:** ask the user for an image path.
 
+Crop it to the part that shows the change. Screenshots are often at 2x, so double the
+CSS-pixel coordinates. On macOS, `sips -c <h> <w> --cropOffset` ignores the offset and
+crops from the centre, so for a corner or a sidebar use a short Swift script with
+`CGImage.cropping(to:)`, then look at the result before uploading it.
+
 Check what's in it before it goes anywhere: no secrets, tokens, internal URLs, other people's
 data or personal details the user wouldn't want published. If anything's doubtful, ask. A
 screenshot over about 2 MB is worth shrinking first (for example `sips -Z 1600` on macOS).
