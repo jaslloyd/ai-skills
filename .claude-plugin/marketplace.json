@@ -6,6 +6,11 @@
       "name": "core",
       "source": "./plugins/core",
       "description": "Skills for everyday engineering work: opening, reviewing and addressing PRs, and getting up to speed on a codebase"
+    },
+    {
+      "name": "football",
+      "source": "./plugins/football",
+      "description": "Skills for following football (soccer): look up a team's fixtures and add them to Google Calendar"
     }
   ]
 }
