@@ -1,6 +1,6 @@
 # ai-skills
 
-The agent skills I use every day for pull request work and for getting up to speed on new codebases.
+The agent skills I use every day for pull request work and for getting up to speed on new codebases, plus one for following football.
 
 They're small, plain-Markdown [`SKILL.md`](https://agentskills.io) files, so they work in Claude Code, Codex and other agents that support skills. Copy them, change them and make them your own. They work with GitHub (`gh`) and GitLab (`glab`).
 
@@ -14,6 +14,7 @@ Pick one way per agent. Installing both a plugin and copied files gives you ever
 ```
 /plugin marketplace add jaslloyd/ai-skills
 /plugin install core@jaslloyd-skills
+/plugin install football@jaslloyd-skills   # optional: football fixtures
 ```
 
 Update later with `/plugin marketplace update jaslloyd-skills`.
@@ -26,6 +27,7 @@ Update later with `/plugin marketplace update jaslloyd-skills`.
 ```bash
 codex plugin marketplace add jaslloyd/ai-skills
 codex plugin add core@jaslloyd-skills
+codex plugin add football@jaslloyd-skills   # optional: football fixtures
 ```
 
 Update later with `codex plugin marketplace upgrade jaslloyd-skills`.
@@ -53,6 +55,7 @@ This copies the skills into your agent's skills folder. Update later with `npx s
 | [`/pr-screenshot`](./plugins/core/skills/pr-screenshot/SKILL.md) | Screenshots the change (or takes your image), hosts it on a never-merged `pr-assets` branch and embeds it in the PR body |
 | [`/pr-feedback`](./plugins/core/skills/pr-feedback/SKILL.md) | Reviews a PR (optionally by number) for bugs, a11y and bad practices, verifies findings, drafts comments |
 | [`/repo-onboarding`](./plugins/core/skills/repo-onboarding/SKILL.md) | Orientation on an unfamiliar codebase: stack, how to run it, layout, gotchas |
+| [`/football-fixtures`](./plugins/football/skills/football-fixtures/SKILL.md) | Looks up any football team's upcoming fixtures across all competitions and adds the ones you pick to Google Calendar (`football` plugin; needs Google Calendar connected) |
 
 ## Add a skill
 
